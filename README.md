@@ -1,7 +1,7 @@
 <h1 align="center">👋 Hi, I'm Nhật Bủn</h1>
 <h3 align="center">💻 Backend Developer (Java Spring / ReactJS)</h3>
 
-<p align="center">⚡ <em>Fun fact:</em> Dốt toán + tiếng Anh nhưng vẫn đam mê học IT 🐧</p>
+<p align="center">⚡ <em>Fun fact:</em> Đã bỏ nghề IT để theo Motion Designer 🐧</p>
 
 ---
 
